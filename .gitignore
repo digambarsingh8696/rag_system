@@ -1,0 +1,36 @@
+# Python bytecode / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+rvenv/
+env/
+
+# Data / models / indexes / vector stores
+data/
+datasets/
+models/
+checkpoints/
+experiments/
+logs/
+wandb/
+vectorstore/
+chroma/
+faiss_index/
+indexes/
+output/
+tmp/
+tmp_*/
+
+# OS / editor junk
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / env
+.env
+.env.*
